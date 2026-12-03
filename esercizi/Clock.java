@@ -23,7 +23,7 @@ public class Clock {
         }
                         
                    
-        else if (ore>= 25 || minuti >=60){
+        else if (ore>= 25 || ore < 0 || minuti < 0 || minuti >=60){
              System.out.println("Errore");
              }
     }
